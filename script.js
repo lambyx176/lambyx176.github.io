@@ -13,7 +13,9 @@
 				{ seuil: 404, texte: "404 pas trouvé" },
 				{ seuil: 413, texte: "erreur 413, je suis une théière" },
 				{ seuil: 500, texte: "bouton de bronze" },
-				{ seuil: 666, texte: "O_O" }
+				{ seuil: 666, texte: "O_O" },
+				{ seuil: 1000, texte: "bouton d'argent"},
+				{ seuil: 1500, texte: "chômeur v2 !"}
 			];
 
 function verifierObjectifA() {
